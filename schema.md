@@ -8,7 +8,12 @@
 
 ## Image Database Schema
 ![](https://github.com/dpark189/InstaPound/blob/master/wiki%20images/database_schema_images.png?raw=true)
-* foreign_keys: author_id
+
+* foreign_keys: post_id
 
 ## Likes Database Schema
 ![](https://github.com/dpark189/InstaPound/blob/master/wiki%20images/database_schema_likes.png?raw=true)
+
+* foreign_keys: user_id, liked_item_id 
+  * liked_item_id: polymorphic association, could refer to a liked post or comment.
+  * Model level validations will check for unique pairings of user_id, liked_item_id, and liked_item_type.
