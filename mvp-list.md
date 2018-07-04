@@ -4,7 +4,7 @@
 2. ## New Account creation, login, and authentication
 *  Users can signup, sign in, log out
 *  Users can't use certain features (posting images, commenting & liking posts) without logging in
-3. ##Profile
+3. ## Profile
 *  Users have public profiles showing their images
 4. ## Post image
 *  Logged in users can post images
@@ -22,6 +22,6 @@
 *  Each user has a private 'feed' for images posted by users they are following
 8. ##Bonus: direct messaging 
 *  Users can send private messages to other users
-9. ##Bonus: hashtags
+9. ## Bonus: hashtags
 *  Images can be tagged with 'hashtags' through their captions
 *  Users can search for images using hashtags
