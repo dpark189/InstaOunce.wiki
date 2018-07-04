@@ -10,8 +10,7 @@
 * Session container
 * Session image container
 * Footer links component
-![](https://github.com/dpark189/InstaPound/blob/master/wiki%20images/Screen%20Shot%202018-07-03%20at%207.02.38%20PM.png?raw=true)
-
+![auth/login/signup wireframe](https://github.com/dpark189/InstaPound/blob/master/wiki%20images/auth_screen_wireframe.png?raw=true)
 ## Nav bar
 * Nav bar container
   * Left nav 
