@@ -36,6 +36,7 @@
     * Comments container
 * Side bar container 
   * Profile picture container
+  * Stories container
 
 ## Explore Page 
 * Nav bar container 
