@@ -14,7 +14,7 @@
 ## Nav bar
 * Nav bar container
   * Left nav 
-    * Company image with title
+    * Company logo
   * Search component 
   * Right nav 
     * Links for explore, notification, and profile when logged in 
