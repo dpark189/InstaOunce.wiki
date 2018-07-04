@@ -27,6 +27,8 @@
   * User search component 
     * Searched user component
 
+![](https://github.com/dpark189/InstaPound/blob/master/wiki%20images/user_search_wireframe.png?raw=true)
+
 ## User feed 
 * Nav bar container
 * Feed container 
@@ -34,6 +36,8 @@
     * Profile picture component
     * Post image component 
     * Comments container
+
+![](https://github.com/dpark189/InstaPound/blob/master/wiki%20images/feed_wireframe.png?raw=true)
 * Side bar container 
   * Profile picture container
   * Stories container
