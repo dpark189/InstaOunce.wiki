@@ -17,11 +17,11 @@
 *  Logged in users can comment on images
 *  Images have counters that display the number of comments they have
 *  A user can see a list of comments for each image
-7. ## Following & Photo feed
+## 7. Following & Photo feed
 *  Logged in users can follow other users
 *  Each user has a private 'feed' for images posted by users they are following
-8. ##Bonus: direct messaging 
+## 8. Bonus: direct messaging 
 *  Users can send private messages to other users
-9. ## Bonus: hashtags
+## 9. Bonus: hashtags
 *  Images can be tagged with 'hashtags' through their captions
 *  Users can search for images using hashtags
