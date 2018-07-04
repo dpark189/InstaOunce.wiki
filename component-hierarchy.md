@@ -20,6 +20,8 @@
     * Links for explore, notification, and profile when logged in 
     * links for login and sign up when not logged in
 
+![](https://github.com/dpark189/InstaPound/blob/master/wiki%20images/navbar_container.png?raw=true)
+
 ## User search
 * User search container 
   * User search component 
