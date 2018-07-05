@@ -21,3 +21,7 @@
 ## Follows Database Schema
 ![](https://github.com/dpark189/InstaPound/blob/master/wiki%20images/database_schema_follows.png?raw=true)
 * foreign_keys: follower_id, followed_user_id
+
+## Comments Database Schema 
+![](https://github.com/dpark189/InstaPound/blob/master/wiki%20images/database_schema_comments.png?raw=true)
+* foreign_keys: author_id, post_id
