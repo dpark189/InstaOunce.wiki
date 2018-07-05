@@ -36,6 +36,15 @@
         liking_users: [1,2,3,4]
       }
     }
+    comments: {
+      1: {
+        id: 1,
+        author_id: 124,
+        body: "i'm a comment",
+        post_id: 1,
+        liking_users: [1,2,3,4]
+      }
+    }
   }
 }
 ```
