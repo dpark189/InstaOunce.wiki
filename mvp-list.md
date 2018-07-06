@@ -8,15 +8,16 @@
 *  Users have public profiles showing their images
 ## 4. Post image
 *  Logged in users can post images
-*  A list of images can be viewed through a infinite scroll
+*  A list of images can be viewed through a infinite scroll on explore and in feed
 *  Logged in users can update image information/captions
 ## 5. Likes 
 *  Logged in users can choose to 'like' an image
+*  Logged in users can choose to 'like' comments
 *  There is a counter that displays the number of likes for a given image
-## 6. Commenting on images
-*  Logged in users can comment on images
-*  Images have counters that display the number of comments they have
-*  A user can see a list of comments for each image
+## 6. Commenting on posts
+*  Logged in users can comment on posts
+*  Posts have counters that display the number of comments they have
+*  A user can see a list of comments for each post
 ## 7. Following & Photo feed
 *  Logged in users can follow other users
 *  Each user has a private 'feed' for images posted by users they are following
