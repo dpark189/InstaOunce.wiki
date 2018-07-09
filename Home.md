@@ -1,5 +1,5 @@
 Welcome to the InstaOunce wiki!
-# InstaPound Proposal
+# InstaOunce Proposal
 
 [InstaOunce Heroku]() (Not yet deployed)
 
