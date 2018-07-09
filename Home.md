@@ -1,4 +1,4 @@
-Welcome to the InstaPound wiki!
+Welcome to the InstaOunce wiki!
 # InstaPound Proposal
 
 [InstaPound Heroku]() (Not yet deployed)
