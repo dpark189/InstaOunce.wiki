@@ -1,7 +1,7 @@
 Welcome to the InstaOunce wiki!
 # InstaPound Proposal
 
-[InstaPound Heroku]() (Not yet deployed)
+[InstaOunce Heroku]() (Not yet deployed)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
