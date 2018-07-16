@@ -1,7 +1,7 @@
 Welcome to the InstaOunce wiki!
 # InstaOunce Proposal
 
-[InstaOunce Heroku]() (Not yet deployed)
+[InstaOunce Heroku](https://insta-ounce.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
