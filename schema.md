@@ -10,6 +10,7 @@
 ![](https://github.com/dpark189/InstaPound/blob/master/wiki%20images/database_schema_images.png?raw=true)
 
 * foreign_keys: post_id
+* photos should be turned into an array of url strings
 
 ## Likes Database Schema
 ![](https://github.com/dpark189/InstaPound/blob/master/wiki%20images/database_schema_likes.png?raw=true)
